@@ -1,10 +1,10 @@
 =======================================================
 CLOUD ANDROID - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://vehicle-mazda-zen-character.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
+URL       : https://reel-earn-tape-pete.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
 Device    : Pixel 6 (Android 14, x86_64)
 Config    : 4GB RAM / 4 cores / KVM / SwiftShader
 ADB       : docker exec android adb ...
 Host      : trycloudflare
-Created   : 2026-12-02 07:46:09 UTC
+Created   : 2026-12-03 12:30:00 UTC
 =======================================================
