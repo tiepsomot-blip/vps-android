@@ -1,10 +1,10 @@
 =======================================================
 CLOUD ANDROID - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://hop-vancouver-cradle-celebration.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
+URL       : https://fibre-dad-incredible-sections.trycloudflare.com/vnc.html?autoconnect=true&resize=scale
 Device    : Pixel 6 (Android 14, x86_64)
 Config    : 4GB RAM / 4 cores / KVM / SwiftShader
 ADB       : docker exec android adb ...
 Host      : trycloudflare
-Created   : 2026-12-04 18:56:57 UTC
+Created   : 2026-12-05 02:27:46 UTC
 =======================================================
